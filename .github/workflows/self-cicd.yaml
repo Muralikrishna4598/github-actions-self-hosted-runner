@@ -1,0 +1,9 @@
+name: self hosted runner test
+on: 
+ push
+jobs:
+ b16_first_job:
+  runs-on: self-hosted
+  steps:
+    - name: message
+      run: echo "Welcome to GitHubactions by Muralikrishna"
